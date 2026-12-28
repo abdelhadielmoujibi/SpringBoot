@@ -1,0 +1,13 @@
+# SpringBoot
+
+A Java 17 Spring Boot project built with Maven.
+
+## Run
+
+From the repository root, use the Maven Wrapper with Java 17:
+
+On Windows: `.\mvnw.cmd spring-boot:run`
+
+On macOS or Linux: `./mvnw spring-boot:run`
+
+To run tests, replace `spring-boot:run` with `test`.

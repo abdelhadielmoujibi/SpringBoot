@@ -1,6 +1,6 @@
 # SpringBoot
 
-A Java 17 Spring Boot project built with Maven.
+A Java 17 Spring Boot project built with Maven. The application retrieves an ImbratorComponent bean from the Spring context and invokes its definition method.
 
 ## Run
 

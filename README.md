@@ -10,4 +10,8 @@ On Windows: `.\mvnw.cmd spring-boot:run`
 
 On macOS or Linux: `./mvnw spring-boot:run`
 
-To run tests, replace `spring-boot:run` with `test`.
+## Test
+
+On Windows: `.\mvnw.cmd test`
+
+On macOS or Linux: `./mvnw test`
